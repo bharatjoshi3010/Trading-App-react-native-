@@ -1,0 +1,32 @@
+make a server folder
+npm init -y (to make node module setup)
+then from the assets folder we are bringing three folders (from the server folder) and a otp service file
+    data - it consists sample stock data
+    docs - it have a .yaml doc which will help us to make api later
+    scripts - it consists a seedStock.js which automaitcally seed this sample stock data to our mongodb database.
+    otp service file - help us to send otp
+install these packages ->
+    npm i yamljs bcryptjs buffer-from dotenv express express-async-errors google-auth-library https-status-codes inline-css jsonwebtoken jwks-rsa mongoose node-cron node-rsa nodemailer otp-generator socket.io swagger-ui-express  
+
+then install a dev dependency 
+    npm i -D nodemon
+
+in package.json change the type:"commonjs" to type:"module"
+
+in the scripts(package.json) add these three scripts :
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "seed": "node scripts/seedStocks.js"
+
+make a config folder
+    make connect.js inside it(to connect mongodb databse with it)
+
+    go to mogodb atlas and make a db there and store the mongodb uri in .env folder
+
+setting up otp :
+    goto elastic-email, setup your account and goto setting section, goto manage domain and verify your email their(its a demo so it can send the otp to your account only)
+
+    then in setting goto SMTP credebtials and then give your email, it will generate all the important credentials for you
+    like mailhost, mailUser, mailpass, mailport, mailfrom
+
+Now also set env for jwt, and socket
