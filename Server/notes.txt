@@ -29,4 +29,15 @@ setting up otp :
     then in setting goto SMTP credebtials and then give your email, it will generate all the important credentials for you
     like mailhost, mailUser, mailpass, mailport, mailfrom
 
-Now also set env for jwt, and socket
+Now also set env for jwt, and socket and register
+
+then we setup 
+    mailsendera.js for otp functioning
+
+and then we make a models folder 
+and inside that we will make 5 different models 
+and Otp.js model is used for diffrentiating b/w different type of otps
+
+then user.js model create userschema
+
+
